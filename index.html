@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jim Burns portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f1e6,#121a13);--ink:light-dark(#1d2419,#ece6d8);--soft:light-dark(#5a5f4f,#b3b09f);--sea:#23402b;--deep:#172a1c;--coral:#d4632a;--sand:light-dark(#ece0c8,#1b261c);--line:light-dark(#dccdb0,#2c3b2d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4.4vw,48px);font-weight:800}
+h3{font-size:22px;font-weight:700}
+p{margin:0 0 12px;max-width:66ch}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+img{max-width:100%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding:12px max(5vw,16px)}
+nav .wrap{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+nav b{font-family:Archivo,sans-serif;font-size:19px;margin-right:auto}
+nav a{text-decoration:none;font-weight:500;padding:8px 0;opacity:.85}
+nav a:hover,nav a:focus-visible{opacity:1;color:var(--coral)}
+@media(max-width:440px){nav .wrap{gap:14px}nav a{font-size:15px}nav b{font-size:17px}}
+</style>
+<nav><div class="wrap"><b>Jim Burns</b><a href="#work">Work</a><a href="#story">Story</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#172a1c}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 40%;animation:drift 18s ease-in-out infinite alternate}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#14261acc 0%,#14261a88 38%,#14261a00 70%),linear-gradient(0deg,#14261a99 0%,#14261a00 30%)}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.hero h1{font-size:clamp(48px,8vw,96px);font-weight:800;margin-bottom:18px}
+.hero h1 span{color:var(--coral)}
+.hero .lead{font-size:clamp(18px,2vw,22px);max-width:30ch}
+@media(max-width:760px){.hero img{object-position:36% 30%}.hero::after{background:linear-gradient(0deg,#14261aee 0%,#14261a88 50%,#14261a00 80%)}}
+</style>
+<header class="band hero">
+<img src="media/climb-rope.jpg" alt="Jim hanging from a rope on a sandstone overhang above a forested valley">
+<div class="wrap">
+<h1>Hello <span>Reach!</span></h1>
+<p class="lead">I'm excited to be applying for your Creative Strategist role. Scroll to learn more about me.</p>
+<p class="lead">I have 8 years of experience doing this work. I also love climbing, swimming in the ocean and playing the bass.</p>
+</div>
+</header>
+
+<style>
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px;margin-top:36px}
+.card h3{margin:16px 0 8px}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--coral);margin-bottom:2px}
+.media{aspect-ratio:9/16;max-height:440px;width:100%;border-radius:18px;background:var(--sand);border:2px dashed var(--line);display:grid;place-items:center;text-align:center;color:var(--soft);font-size:14px;padding:16px}
+.media.wide{aspect-ratio:16/9;max-height:none}
+.media span{display:block;font-family:Archivo,sans-serif;font-size:17px;color:var(--ink);margin-bottom:4px}
+.intro{color:var(--soft);font-size:18px}
+</style>
+<section class="band" id="work">
+<div class="wrap">
+<h2>Work that fits this role</h2>
+<p class="intro">Research, angles, hooks, briefs and testing. Here are four projects that show how I work.</p>
+<div class="feat">
+<article class="card">
+<div class="embed"><iframe src="https://player.vimeo.com/video/985110762" title="UScellular Network Claims Case Study" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<h3>UScellular: AI-driven programmatic</h3>
+<span class="tag">Said Differently</span>
+<p>I ran UScellular's programmatic display and paid social as client lead, project manager and digital producer. I used AI to write ad copy and Flashtalking dynamic creative to A/B test banner concepts, then auto-optimization pushed budget to the winners. We'd review what performed, update the creative and test again.</p>
+</article>
+<article class="card">
+<div class="shorts" id="shorts" tabindex="0" aria-label="Kristen Merritt Shorts"><div class="sh"><div class="embed tallsh"><iframe src="https://www.youtube.com/embed/t8JSKWXMEYI" title="Kristen Merritt Stateside cover" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><span>Stateside cover</span></div><div class="sh"><div class="embed tallsh"><iframe src="https://www.youtube.com/embed/ARM9EnROCqM" title="Kristen Merritt Babydoll cover" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><span>Babydoll cover</span></div><div class="sh"><div class="embed tallsh"><iframe src="https://www.youtube.com/embed/9coFME5vU3A" title="Kristen Merritt Dracula cover" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><span>Dracula cover</span></div></div><div class="shnav"><button type="button" data-t="shorts" data-d="-1" aria-label="Previous Short">‹</button><button type="button" data-t="shorts" data-d="1" aria-label="Next Short">›</button></div>
+<h3>Kristen Merritt: hooks that grew a channel</h3>
+<span class="tag">Independent</span>
+<p>I built Kristen's short-form plan across TikTok, YouTube Shorts and Instagram Reels. Tracking trends and testing different hooks and formats, then doubling down on what worked, grew her YouTube subscribers 170%.</p>
+</article>
+<article class="card">
+<div class="embed tall"><iframe src="https://player.vimeo.com/video/687504814" title="OREO TikTok campaign" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<h3>OREO: the first TikTok campaign</h3>
+<span class="tag">The Martin Agency · early 2020</span>
+<p>Before most brands were on TikTok, OREO planned to run this campaign on its usual social channels. I pitched taking it to TikTok instead. The campaign delivered 2 billion impressions.</p>
+</article>
+<article class="card">
+<div class="shorts" id="holly" tabindex="0" aria-label="Trees Company holly ad hook versions"><div class="sh"><video src="media/holly-hook1.mp4" muted loop playsinline autoplay preload="metadata" aria-label="Holly ad, hook 1"></video><span>Hook 1</span></div><div class="sh"><video src="media/holly-hook2.mp4" muted loop playsinline autoplay preload="metadata" aria-label="Holly ad, hook 2"></video><span>Hook 2</span></div><div class="sh"><video src="media/holly-hook3.mp4" muted loop playsinline autoplay preload="metadata" aria-label="Holly ad, hook 3"></video><span>Hook 3</span></div></div>
+<div class="shnav"><button type="button" data-t="holly" data-d="-1" aria-label="Previous hook">‹</button><button type="button" data-t="holly" data-d="1" aria-label="Next hook">›</button></div>
+<h3>Trees Company: one ad, three hooks</h3>
+<span class="tag">Independent · holiday Reel</span>
+<p>A holiday ad answering a question homeowners ask every December: why doesn't my holly have berries? Same footage, same caption and the same "Book time with an arborist" call to action, with three different hooks to test which one stops the scroll.</p>
+</article>
+</div>
+</div>
+</section>
+
+<style>
+.story{background:var(--sand)}
+.era{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(20px,4vw,56px);padding-block:40px;border-top:1px solid var(--line)}
+.era:first-of-type{border-top:0}
+.when{font-family:Archivo,sans-serif;font-weight:700;color:var(--coral);font-size:16px;margin-bottom:6px}
+.era h3{font-size:clamp(24px,3vw,32px)}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;margin-top:22px}
+.proj{background:var(--bg);border-radius:16px;padding:18px;border:1px solid var(--line)}
+.proj .media{aspect-ratio:16/9;max-height:none;margin-bottom:14px;border-radius:12px;font-size:13px}
+.proj h4{font-family:Archivo,sans-serif;font-size:18px;margin:0 0 6px}
+.proj p{font-size:15px;margin:0}
+.tweet{display:block;text-decoration:none;background:var(--sand);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:14px;font-size:15px;line-height:1.45}
+.tweet .who,.tweet .said,.tweet .date{display:block}.tweet .who{color:var(--soft);margin-bottom:6px}.tweet .who b{color:var(--ink)}.tweet .date{color:var(--soft);font-size:13px;margin-top:8px}.tweet:hover .date,.tweet:focus-visible .date{color:var(--coral)}
+.vid{display:block;text-decoration:none;margin-bottom:14px}.vid svg{display:block;width:100%;border-radius:12px}.vid span{display:block;font-size:13px;color:var(--soft);margin-top:6px}.vid:hover span,.vid:focus-visible span{color:var(--coral)}
+.embed{position:relative;aspect-ratio:16/9;margin-bottom:14px;border-radius:12px;overflow:hidden;background:#000}.embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.twitter-tweet{margin:0 0 14px!important}
+.vid.tall,.embed.tall{width:min(100%,248px);margin-inline:auto}.embed.tall{aspect-ratio:9/16}
+.shorts{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.shorts .sh{flex:0 0 min(62%,200px);scroll-snap-align:start;text-decoration:none}.shorts video{display:block;width:100%;aspect-ratio:9/16;border-radius:14px;background:#000}.shorts svg{display:block;width:100%;border-radius:14px}.shorts span{display:block;font-size:13px;color:var(--soft);margin-top:6px}.embed.tallsh{aspect-ratio:9/16;margin:0}.shnav{display:flex;gap:8px;margin-top:8px}.shnav button{min-height:44px;min-width:44px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 18px Inter,sans-serif;cursor:pointer}.shnav button:focus-visible{outline:2px solid var(--coral)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips span{background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:14px}
+@media(max-width:760px){.era{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band story" id="story">
+<div class="wrap">
+<h2>The story so far</h2>
+<p class="intro">From summer intern to independent strategist.</p>
+
+<div class="era">
+<div><div class="when">July 2026 to now</div><h3>Independent strategist</h3></div>
+<div>
+<p>I work with small businesses and an independent artist as their marketing strategist, building their digital presence and turning it into leads, listeners and customers.</p>
+<div class="projects">
+<div class="proj"><h4>Kristen Merritt Music</h4><p>Short-form organic strategy across TikTok, Shorts and Reels, with A/B testing on hooks and formats. YouTube subscribers up 170%.</p></div>
+<div class="proj"><video src="media/trees-site-scroll.mp4" muted loop playsinline autoplay preload="metadata" aria-label="Scrolling through the Trees Company RVA homepage" style="width:100%;aspect-ratio:16/10;border-radius:12px;margin-bottom:14px;display:block;background:#000"></video><h4>Trees Company RVA</h4><p>A Richmond tree company with a bigger mission: permaculture, healthier backyard ecosystems and 10% of profits to local nonprofits. I built its story and a landing page for every service so it shows up first in local search.</p></div>
+<div class="proj"><div class="embed"><iframe src="https://www.youtube.com/embed/i5Q4kUfmNWc" title="RVA3D What ThEffect episode 1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><h4>RVA3D</h4><p>"What Th'Effect?", an educational YouTube series built from scratch to make the studio's founder a go-to voice in 3D, with Shorts, Reels and TikTok cutdowns that drive viewers to the channel and, from there, to client work.</p></div>
+</div>
+</div>
+</div>
+
+<div class="era">
+<div><div class="when">2025 to 2026</div><h3>Pet care brand</h3></div>
+<div>
+<p>I worked on a pet care brand as a project manager, producing large-scale campaigns across email, social, blogs and websites. It gave me a lot of hands-on experience working closely with teams to produce content quickly in a regulated industry.</p>
+</div>
+</div>
+
+<div class="era">
+<div><div class="when">2022 to 2025</div><h3>Said Differently</h3></div>
+<div>
+<p>I was a digital producer across GE Vernova, UScellular, Aptive Pest Control, UNICEF USA and McDermott Will &amp; Schulte. I loved the start-up pace, where I became producer, account manager, copywriter, market research analyst and strategist all at once.</p>
+<p>My biggest project was UScellular's programmatic work: AI-written copy and Flashtalking dynamic creative, tested and optimized toward the winners. I also ran programmatic fundraising ads for UNICEF USA and produced Aptive's first TV and streaming campaign, working with teams in Amsterdam, Bogotá, Singapore, South Korea and India.</p>
+<div class="chips"><span>Programmatic display</span><span>Paid social</span><span>AI copy</span><span>A/B testing</span><span>Dynamic creative</span><span>TV and streaming</span></div>
+</div>
+</div>
+
+<div class="era">
+<div><div class="when">2018 to 2022</div><h3>The Martin Agency</h3></div>
+<div>
+<p>I started my career at The Martin Agency as a summer intern. My first project was releasing a Wiz Khalifa single on an OREO cookie! Over four years I went from intern to Activations Producer, learning about brand strategy, digital content and experiential production from incredible mentors. Here are some of the productions I led.</p>
+<div class="projects">
+<div class="proj"><div class="embed"><iframe src="https://player.vimeo.com/video/694979205" title="Busch Light Save a Tree PSA" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><h4>Busch Light "Save a Tree"</h4><p>Met one of my favorite actors and won a Webby Award! Not too bad for a day in the woods.</p></div>
+<div class="proj"><div class="embed"><iframe src="https://www.youtube.com/embed/PMWMrnIZNqE" title="Purina Project ReCoop" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><h4>Purina Project ReCoop</h4><p>To make the video, we also had to build the coop from recycled materials, test it, find the recipient and install it. Ever hear the phrase "herding chickens"? I have stories.</p></div>
+<div class="proj"><div class="embed"><iframe src="https://www.youtube.com/embed/Vln1L8b2QP4" title="GEICO Scoop There It Is Ice Cream" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe></div><h4>GEICO "Scoop, There It Is"</h4><p>I produced an ice cream flavor as a collab between Tag Team and Mikey Likes It. DC Glenn from Tag Team told me how much he hates cherries. He really hates cherries.</p></div>
+<div class="proj"><blockquote class="twitter-tweet"><p lang="en" dir="ltr">Dropping 🎶 on an <a href="https://twitter.com/Oreo">@Oreo</a> cookie. New song and commercial with me and Bash this Sunday night on CBS😝 <a href="https://twitter.com/hashtag/StayPlayful">#StayPlayful</a> <a href="https://twitter.com/hashtag/ad">#ad</a></p>&mdash; Wiz Khalifa (@wizkhalifa) <a href="https://twitter.com/wizkhalifa/status/1094449231035797504">February 10, 2019</a></blockquote><h4>OREO Music Box</h4><p>My first project as an intern: releasing a Wiz Khalifa single on an OREO cookie.</p></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.about .wrap{display:block}
+.gal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px;margin-top:28px}
+.gal figure{margin:0;position:relative;height:clamp(300px,38vw,480px);overflow:hidden;border-radius:18px;background:var(--sand)}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;animation:drift 14s ease-in-out infinite alternate}
+.g1 img{object-position:40% 40%;transform-origin:40% 30%}.g2 img{object-position:50% 35%;animation-delay:-4s}.g3 img{object-position:50% 30%;animation-delay:-8s}
+.gal figcaption{position:absolute;left:12px;bottom:12px;background:#ffffffe6;color:#0b1f2a;font-weight:600;font-size:14px;padding:6px 12px;border-radius:99px}
+@keyframes drift{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.1) translate(-1.5%,-1%)}}
+
+
+.loves{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.loves div{text-align:center;font-weight:600}
+.loves svg{width:100%;max-width:140px;display:block;margin:0 auto 8px}
+@media(max-width:760px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="about">
+<div class="wrap">
+<div>
+<h2>Off the clock</h2>
+<p class="intro">When I'm not working on ads, I'm climbing, swimming in the ocean or playing the bass. All three reward the same habit I bring to creative testing: try it, see what happens, adjust, go again.</p>
+</div>
+<div class="gal">
+<figure class="g2"><img src="media/boulder.jpg" alt="Jim bouldering up a tall granite boulder in the desert" loading="lazy"><figcaption>Bouldering</figcaption></figure>
+<figure class="g3"><img src="media/sailing.jpg" alt="Jim smiling at the tiller of a sailboat on open water" loading="lazy"><figcaption>On the water</figcaption></figure>
+</div>
+</div>
+</section>
+
+<style>
+footer{background:var(--deep);color:#fff}
+footer h2{margin-bottom:14px}
+footer p{font-size:18px}
+footer .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+footer .links a{background:var(--coral);color:#0b1f2a;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:99px;min-height:44px;display:inline-flex;align-items:center}
+footer .links a.alt{background:transparent;color:#fff;border:1px solid #ffffff66}
+footer small{display:block;margin-top:40px;opacity:.6}
+</style>
+<footer class="band" id="contact">
+<div class="wrap">
+<h2>Let's talk, Reach.</h2>
+<p>I'd love to bring this to your brand partners. Email me at jimburns550@gmail.com.</p>
+<div class="links"><a href="mailto:jimburns550@gmail.com">Email me</a><a class="alt" href="https://www.linkedin.com/in/jimburns550">LinkedIn</a></div>
+<small>Jim Burns · Richmond, Virginia · Remote</small>
+</div>
+</footer>
+
+<script>{const go=(id,d)=>{const r=document.getElementById(id),w=r.firstElementChild.getBoundingClientRect().width+12;r.scrollBy({left:d*w,behavior:"smooth"})};document.querySelectorAll(".shnav button").forEach(b=>b.addEventListener("click",()=>go(b.dataset.t,+b.dataset.d)));document.querySelectorAll(".shorts").forEach(r=>r.addEventListener("keydown",e=>{if(e.key==="ArrowRight")go(r.id,1);if(e.key==="ArrowLeft")go(r.id,-1)}))}</script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
